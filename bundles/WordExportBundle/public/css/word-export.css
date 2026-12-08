@@ -1,0 +1,46 @@
+/**
+ * Catlyn
+ *
+ * This source file is licensed under the GNU General Public License version 3 (GPLv3).
+ *
+ * Full copyright and license information is available in
+ * LICENSE.md and NOTICE.md which are distributed with this source code.
+ *
+ * @copyright  Copyright (c) Catlyn contributors and the original authors (see NOTICE.md)
+ * @license    https://www.gnu.org/licenses/gpl-3.0.html  GNU General Public License version 3 (GPLv3)
+ */
+
+
+body {
+    font-family: Arial;
+    font-size: 12px;
+}
+
+h1,h2,h3,h4,h5,h6 {
+    font-family: Arial;
+}
+
+h1 {
+    font-size: 20px;
+}
+
+h2 {
+    font-size: 18px;
+}
+
+h3 {
+    font-size: 16px;
+}
+
+h4,h5,h6 {
+    font-size: 14px;
+}
+
+.element-headline {
+    color: #cc2929;
+    font-size: 12px;
+    font-style:italic;
+    width: 100%;
+    border-bottom: 1px solid #cc2929;
+    page-break-before: always;
+}
